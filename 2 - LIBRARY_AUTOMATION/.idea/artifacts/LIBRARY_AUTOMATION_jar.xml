@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="LIBRARY_AUTOMATION:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/LIBRARY_AUTOMATION_jar</output-path>
+    <root id="archive" name="LIBRARY_AUTOMATION.jar">
+      <element id="module-output" name="LIBRARY_AUTOMATION" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/../../../6 - SQL/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
